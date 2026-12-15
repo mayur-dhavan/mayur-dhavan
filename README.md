@@ -149,6 +149,7 @@ Merged pull requests I authored:
 | [Automattic/mongoose](https://github.com/Automattic/mongoose) | [#16732](https://github.com/Automattic/mongoose/pull/16732) - fix(array): respect `castNonArrays` path option on nested arrays | Nov 23, 2026 |
 | [Automattic/mongoose](https://github.com/Automattic/mongoose) | [#16733](https://github.com/Automattic/mongoose/pull/16733) - fix(schema): remove alias mapping in `removeVirtual()` | Nov 23, 2026 |
 | [markedjs/marked](https://github.com/markedjs/marked) | [#4348](https://github.com/markedjs/marked/pull/4348) - fix: strip leading whitespace from paragraph lines | Dec 15, 2026 |
+| [Automattic/mongoose](https://github.com/Automattic/mongoose) | [#16832](https://github.com/Automattic/mongoose/pull/16832) - perf(document): avoid exponential recursion in `isDirectModified()` for deeply nested paths | Dec 15, 2026 |
 
 Co-authored contribution (credited in a maintainer's commit):
 
